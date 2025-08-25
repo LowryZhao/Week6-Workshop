@@ -1,0 +1,12 @@
+<div class="container mt-4">
+  <h2>Week 6 Live Chat</h2>
+  <form (ngSubmit)="sendMessage()">
+    <div class="input-group mb-3">
+      <input type="text" class="form-control" placeholder="Input Message..." [(ngModel)]="message" name="message" required>
+      <button class="btn btn-primary" type="submit">Send</button>
+    </div>
+  </form>
+  <ul class="list-group">
+    <li class="list-group-item" *ngFor="let msg of messages">{{ msg }}</li>
+  </ul>
+</div>
